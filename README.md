@@ -1,12 +1,13 @@
-<p align="center"><img src="logo.png" width="140" alt="Lazem logo"></p>
+<p align="center"><img src="logo.svg" width="140" alt="Lazem logo"></p>
 
 # Lazem-Browser
 
-Hazem's Lazem Browser project (متصفح لازم): a desktop browser built with Electron.
+Hazem's Lazem Browser project (متصفح لازم): a pure web version — HTML/CSS/JS only, no Electron.
 
-Three edition folders, named by Hazem:
-- `Lazem_Compelete`
-- `Lazem_Build`
-- `Lazem_Test`
+- Start page with search across 11 engines: Google, Bing, DuckDuckGo, Brave, Yahoo, Yandex, Baidu, Ecosia, Startpage, Perplexity, ChatGPT
+- Internal pages with lazem:// addresses: lazem://newtab and lazem://settings
+- Chrome-style shortcuts: the + tile asks for a name and URL, saved in the browser (localStorage)
+- Multiple tabs with their own internal addresses
+- Customization: move and resize the panel, pick the background color
 
-Right now all three contain the same shared core (v0.1). Edition-specific differences are not defined yet. Each folder has its own README.md and EDITION.md. The logo is a proposed placeholder, not approved branding.
+Live on GitHub Pages: https://hazemyt55.github.io/Lazem-Browser/
